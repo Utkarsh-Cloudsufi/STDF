@@ -1,5 +1,5 @@
 """
-Ultimate Query-Based Data Aggregator with Extended Input Format
+Ultimate Query-Based Data Aggregator
 
 """
 
